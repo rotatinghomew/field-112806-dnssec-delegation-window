@@ -1,0 +1,4 @@
+{"id":"p1","at":0,"zone":"courses","ns":["dns-a"],"ds":["d1"],"ttl":30}
+{"id":"p2","at":10,"zone":"courses","ns":["dns-a","dns-b"],"ds":["d1","d2"],"ttl":18}
+{"id":"p3","at":18,"zone":"courses","ns":["dns-b"],"ds":["d2"],"ttl":12}
+{"id":"p4","at":0,"zone":"produce","ns":["dns-a"],"ds":["d3"],"ttl":35}

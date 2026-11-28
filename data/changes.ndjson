@@ -1,0 +1,4 @@
+{"id":"a1","at":19,"kind":"retire-request","zone":"courses","key":null}
+{"id":"a2","at":23,"kind":"key-withdrawn","zone":"courses","key":"k1"}
+{"id":"a3","at":25,"kind":"authority-offline","zone":"courses","key":null}
+{"id":"a4","at":26,"kind":"restore-request","zone":"courses","key":"k1"}

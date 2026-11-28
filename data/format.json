@@ -1,0 +1,87 @@
+{
+  "zones": {
+    "fields": [
+      "id",
+      "name",
+      "old",
+      "new"
+    ],
+    "references": []
+  },
+  "parents": {
+    "fields": [
+      "id",
+      "at",
+      "zone",
+      "ns",
+      "ds",
+      "ttl"
+    ],
+    "references": [
+      [
+        "zone",
+        "zones",
+        false
+      ]
+    ]
+  },
+  "children": {
+    "fields": [
+      "id",
+      "at",
+      "zone",
+      "server",
+      "key",
+      "digest",
+      "validUntil",
+      "rrAddress",
+      "checked"
+    ],
+    "references": [
+      [
+        "zone",
+        "zones",
+        false
+      ]
+    ]
+  },
+  "views": {
+    "fields": [
+      "id",
+      "at",
+      "resolver",
+      "zone",
+      "parent",
+      "reachable",
+      "cacheUntil"
+    ],
+    "references": [
+      [
+        "zone",
+        "zones",
+        false
+      ],
+      [
+        "parent",
+        "parents",
+        false
+      ]
+    ]
+  },
+  "changes": {
+    "fields": [
+      "id",
+      "at",
+      "kind",
+      "zone",
+      "key"
+    ],
+    "references": [
+      [
+        "zone",
+        "zones",
+        false
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{"id":"v1","at":11,"resolver":"campus","zone":"courses","parent":"p2","reachable":["dns-a","dns-b"],"cacheUntil":29}
+{"id":"v2","at":14,"resolver":"ridge","zone":"courses","parent":"p1","reachable":["dns-a"],"cacheUntil":27}
+{"id":"v3","at":20,"resolver":"coast","zone":"courses","parent":"p3","reachable":["dns-b"],"cacheUntil":32}
+{"id":"v4","at":22,"resolver":"campus","zone":"courses","parent":"p3","reachable":["dns-b"],"cacheUntil":34}
+{"id":"v5","at":24,"resolver":"ridge","zone":"courses","parent":"p1","reachable":["dns-a"],"cacheUntil":27}

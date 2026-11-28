@@ -1,0 +1,4 @@
+{"id":"c1","at":0,"zone":"courses","server":"dns-a","key":"k1","digest":"d1","validUntil":43,"rrAddress":"192.0.2.11","checked":true}
+{"id":"c2","at":7,"zone":"courses","server":"dns-b","key":"k2","digest":"d2","validUntil":65,"rrAddress":"192.0.2.21","checked":true}
+{"id":"c3","at":16,"zone":"courses","server":"dns-a","key":"k2","digest":"d2","validUntil":38,"rrAddress":"192.0.2.11","checked":true}
+{"id":"c4","at":8,"zone":"produce","server":"dns-a","key":"k3","digest":"d3","validUntil":55,"rrAddress":"192.0.2.13","checked":true}
